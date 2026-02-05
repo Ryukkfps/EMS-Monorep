@@ -1,0 +1,7 @@
+organization=cuplprojects
+projectKey=cuplprojects_EMS
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.79454
+dashboardUrl=https://sonarcloud.io/dashboard?id=cuplprojects_EMS
+ceTaskId=AZwn01eMYdrPHzmpemwF
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZwn01eMYdrPHzmpemwF
